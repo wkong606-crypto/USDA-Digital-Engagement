@@ -1,0 +1,4 @@
+model,weighted_MAE
+Training mean baseline,0.2962214045815879
+Weighted logistic,0.14770721187582136
+Gradient boosting,0.14801226679487428

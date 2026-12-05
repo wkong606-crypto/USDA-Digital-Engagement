@@ -1,0 +1,57 @@
+page,device,region,returning_band,sessions,engaged,exits,events,cells,engagement,exits_per_session,events_per_session,nonengaged,recommendation
+Radio,desktop,Non-US,Low returning (<10%),2208613,299229,1915866,6269764,5044,0.1354827667862138,0.8674521068199816,2.8387789078485004,1909384,"Test searchable transcripts, topic filters and accessible audio navigation."
+Homepage,mobile,US,Higher returning (10%+),2323210,1213387,1866875,33349492,364,0.5222889880811463,0.8035756560965216,14.354919271180822,1109823,Test a task-based navigation assistant and prominent service shortcuts.
+Homepage,desktop,US,Higher returning (10%+),2329764,1509298,1533382,42019440,360,0.64783299939393,0.6581705271435219,18.035921234940535,820466,Test a task-based navigation assistant and prominent service shortcuts.
+Homepage,desktop,Non-US,Low returning (<10%),397131,98489,349192,3945319,7125,0.248001289247125,0.8792866837391188,9.934553081980505,298642,Test a task-based navigation assistant and prominent service shortcuts.
+Radio,desktop,Non-US,Higher returning (10%+),177396,33513,156503,425759,1161,0.1889163228032199,0.8822239509346321,2.4000484791088863,143883,"Test searchable transcripts, topic filters and accessible audio navigation."
+Radio,desktop,US,Low returning (<10%),158565,29400,132951,480041,95,0.18541292214549238,0.838463721502223,3.0274083183552487,129165,"Test searchable transcripts, topic filters and accessible audio navigation."
+Radio,desktop,US,Higher returning (10%+),190850,64245,157943,555950,258,0.3366256222164003,0.8275766308619334,2.913020696882368,126605,"Test searchable transcripts, topic filters and accessible audio navigation."
+Homepage,desktop,Non-US,Higher returning (10%+),290199,181221,166824,5513730,5460,0.6244714833614176,0.574860699037557,18.999824258526047,108978,Test a task-based navigation assistant and prominent service shortcuts.
+Press releases,desktop,US,Higher returning (10%+),223736,130842,147933,810442,326,0.5848053062537991,0.6611944434512104,3.6223137984052634,92894,Test topic/date search and source-linked summaries.
+Press releases,desktop,Non-US,Low returning (<10%),115079,37732,106780,1233227,2568,0.32787910913372553,0.9278843229433693,10.716351376011263,77347,Test topic/date search and source-linked summaries.
+Loans and grants,mobile,US,Higher returning (10%+),215468,154142,108452,858436,353,0.7153823305548852,0.503332281359645,3.9840533165017544,61326,Pilot a guided program finder with eligibility questions and official application links.
+Radio,mobile,Non-US,Higher returning (10%+),63509,12798,57268,149361,412,0.2015147459415201,0.9017304633988883,2.3518084051079375,50711,"Test searchable transcripts, topic filters and accessible audio navigation."
+Homepage,mobile,Non-US,Low returning (<10%),103844,54224,81488,1631058,4944,0.5221678671853934,0.7847155348407227,15.706810215322985,49620,Test a task-based navigation assistant and prominent service shortcuts.
+Press releases,desktop,Non-US,Higher returning (10%+),63829,24037,49571,186350,1056,0.3765843112065049,0.776621911670244,2.919519340738536,39792,Test topic/date search and source-linked summaries.
+Homepage,mobile,Non-US,Higher returning (10%+),67177,36210,50477,1092233,1391,0.5390237730175507,0.7514030099587656,16.259032109204043,30967,Test a task-based navigation assistant and prominent service shortcuts.
+Loans and grants,desktop,US,Higher returning (10%+),137988,114476,45474,551472,360,0.8296083717424704,0.32955039568658145,3.996521436646665,23512,Pilot a guided program finder with eligibility questions and official application links.
+Radio,mobile,US,Higher returning (10%+),28062,6341,25101,71015,70,0.22596393699665027,0.894483643361129,2.530646425771506,21721,"Test searchable transcripts, topic filters and accessible audio navigation."
+Press releases,mobile,US,Higher returning (10%+),51445,36451,32934,182769,336,0.7085431042861308,0.640178831762076,3.5527067742249003,14994,Test topic/date search and source-linked summaries.
+Press releases,desktop,US,Low returning (<10%),17459,3019,16202,71497,38,0.17291941119193538,0.9280027492983561,4.095137178532562,14440,Test topic/date search and source-linked summaries.
+Radio,mobile,Non-US,Low returning (<10%),10065,923,9706,28500,379,0.09170392449080973,0.9643318430203676,2.831594634873323,9142,"Test searchable transcripts, topic filters and accessible audio navigation."
+Homepage,desktop,US,Low returning (<10%),23227,15003,19935,317481,5,0.6459293064106428,0.8582683945408361,13.668618418220175,8224,Test a task-based navigation assistant and prominent service shortcuts.
+Homepage,tablet,US,Higher returning (10%+),27407,19332,17051,487668,226,0.7053672419454884,0.6221403291130003,17.793556390703106,8075,Test a task-based navigation assistant and prominent service shortcuts.
+Product of USA,desktop,US,Higher returning (10%+),10488,6195,7706,133462,91,0.590675057208238,0.734744469870328,12.725209763539283,4293,Test plain-language label FAQs and source-linked guidance.
+Radio,mobile,US,Low returning (<10%),5358,1391,4678,15755,89,0.25961179544606194,0.8730869727510265,2.9404628592758493,3967,"Test searchable transcripts, topic filters and accessible audio navigation."
+Press releases,mobile,Non-US,Low returning (<10%),11712,7750,6089,40852,512,0.661714480874317,0.5198941256830601,3.488046448087432,3962,Test topic/date search and source-linked summaries.
+Product of USA,mobile,US,Low returning (<10%),5785,2298,5529,24781,67,0.3972342264477096,0.9557476231633535,4.283664649956785,3487,Test plain-language label FAQs and source-linked guidance.
+Homepage,mobile,US,Low returning (<10%),4751,2167,3862,55843,1,0.45611450221006106,0.812881498631867,11.753946537571037,2584,Test a task-based navigation assistant and prominent service shortcuts.
+Loans and grants,desktop,Non-US,Low returning (<10%),3850,1848,2772,13297,264,0.48,0.72,3.453766233766234,2002,Pilot a guided program finder with eligibility questions and official application links.
+Loans and grants,mobile,US,Low returning (<10%),6154,4335,3434,24202,12,0.7044198895027625,0.5580110497237569,3.9327266818329543,1819,Pilot a guided program finder with eligibility questions and official application links.
+Homepage,tablet,US,Low returning (<10%),7437,5629,4190,215614,127,0.7568912195777867,0.563399220115638,28.99206669355923,1808,Test a task-based navigation assistant and prominent service shortcuts.
+Loans and grants,tablet,US,Low returning (<10%),3875,2282,2126,12917,156,0.5889032258064516,0.5486451612903226,3.3334193548387097,1593,Pilot a guided program finder with eligibility questions and official application links.
+Veterans,mobile,US,Low returning (<10%),3951,2421,3104,15229,35,0.6127562642369021,0.7856238926853961,3.8544672234877244,1530,Test mobile-first resource navigation and human-support handoff.
+Loans and grants,mobile,Non-US,Low returning (<10%),2996,1526,2086,11496,209,0.5093457943925234,0.6962616822429907,3.837116154873164,1470,Pilot a guided program finder with eligibility questions and official application links.
+Veterans,mobile,US,Higher returning (10%+),3431,2126,2588,12769,17,0.6196444185368697,0.7542990381812883,3.7216554940250655,1305,Test mobile-first resource navigation and human-support handoff.
+Homepage,tablet,Non-US,Low returning (<10%),3513,2324,2253,66507,237,0.6615428408767435,0.64133219470538,18.931682322801024,1189,Test a task-based navigation assistant and prominent service shortcuts.
+Product of USA,mobile,US,Higher returning (10%+),2083,1196,1799,9983,22,0.5741718674987998,0.8636581853096496,4.792606817090735,887,Test plain-language label FAQs and source-linked guidance.
+Loans and grants,tablet,US,Higher returning (10%+),2524,1665,1385,8976,72,0.6596671949286846,0.5487321711568938,3.556259904912837,859,Pilot a guided program finder with eligibility questions and official application links.
+Press releases,mobile,Non-US,Higher returning (10%+),3442,2688,1876,14581,196,0.7809413131900058,0.5450319581638582,4.236199883788495,754,Test topic/date search and source-linked summaries.
+Press releases,mobile,US,Low returning (<10%),1643,1031,1034,9367,26,0.6275106512477175,0.6293365794278758,5.701156421180767,612,Test topic/date search and source-linked summaries.
+Product of USA,desktop,Non-US,Low returning (<10%),1204,644,1106,4695,69,0.5348837209302325,0.9186046511627907,3.8995016611295683,560,Test plain-language label FAQs and source-linked guidance.
+Product of USA,mobile,Non-US,Low returning (<10%),755,196,742,2583,50,0.2596026490066225,0.9827814569536424,3.4211920529801323,559,Test plain-language label FAQs and source-linked guidance.
+Product of USA,desktop,US,Low returning (<10%),949,392,685,6298,29,0.4130663856691254,0.7218124341412012,6.636459430979979,557,Test plain-language label FAQs and source-linked guidance.
+Veterans,desktop,US,Higher returning (10%+),1974,1448,1301,7106,27,0.7335359675785208,0.6590678824721378,3.5997973657548124,526,Test mobile-first resource navigation and human-support handoff.
+Press releases,tablet,US,Low returning (<10%),882,574,560,3553,53,0.6507936507936508,0.6349206349206349,4.028344671201814,308,Test topic/date search and source-linked summaries.
+Loans and grants,desktop,Non-US,Higher returning (10%+),1456,1246,406,5058,81,0.8557692307692307,0.27884615384615385,3.473901098901099,210,Pilot a guided program finder with eligibility questions and official application links.
+Product of USA,desktop,Non-US,Higher returning (10%+),460,252,294,2158,17,0.5478260869565217,0.6391304347826087,4.691304347826087,208,Test plain-language label FAQs and source-linked guidance.
+Homepage,tablet,Non-US,Higher returning (10%+),1148,966,504,19654,63,0.8414634146341463,0.43902439024390244,17.12020905923345,182,Test a task-based navigation assistant and prominent service shortcuts.
+Veterans,desktop,US,Low returning (<10%),377,238,266,1433,16,0.6312997347480106,0.7055702917771883,3.8010610079575597,139,Test mobile-first resource navigation and human-support handoff.
+Veterans,desktop,Non-US,Low returning (<10%),154,28,140,434,11,0.18181818181818182,0.9090909090909091,2.8181818181818183,126,Test mobile-first resource navigation and human-support handoff.
+Loans and grants,mobile,Non-US,Higher returning (10%+),546,420,266,1867,34,0.7692307692307693,0.48717948717948717,3.4194139194139193,126,Pilot a guided program finder with eligibility questions and official application links.
+Press releases,tablet,Non-US,Low returning (<10%),196,84,140,559,14,0.42857142857142855,0.7142857142857143,2.8520408163265305,112,Test topic/date search and source-linked summaries.
+Loans and grants,desktop,US,Low returning (<10%),736,639,265,3167,5,0.8682065217391305,0.360054347826087,4.302989130434782,97,Pilot a guided program finder with eligibility questions and official application links.
+Product of USA,mobile,Non-US,Higher returning (10%+),168,84,126,628,6,0.5,0.75,3.738095238095238,84,Test plain-language label FAQs and source-linked guidance.
+Press releases,tablet,US,Higher returning (10%+),504,420,294,3033,26,0.8333333333333334,0.5833333333333334,6.017857142857143,84,Test topic/date search and source-linked summaries.
+Product of USA,tablet,US,Low returning (<10%),154,84,154,1057,11,0.5454545454545454,1.0,6.863636363636363,70,Test plain-language label FAQs and source-linked guidance.
+Veterans,tablet,US,Low returning (<10%),153,84,98,876,5,0.5490196078431373,0.6405228758169934,5.7254901960784315,69,Test mobile-first resource navigation and human-support handoff.

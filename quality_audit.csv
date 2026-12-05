@@ -1,0 +1,22 @@
+page,device,invalid_cells
+Homepage,desktop,0
+Homepage,mobile,0
+Homepage,tablet,0
+Homepage,smart tv,0
+Radio,desktop,0
+Radio,mobile,0
+Radio,tablet,0
+Press releases,desktop,0
+Press releases,mobile,0
+Press releases,tablet,0
+Press releases,smart tv,0
+Product of USA,desktop,0
+Product of USA,mobile,0
+Product of USA,tablet,0
+Loans and grants,mobile,0
+Loans and grants,desktop,0
+Loans and grants,tablet,0
+Loans and grants,smart tv,0
+Veterans,mobile,0
+Veterans,desktop,0
+Veterans,tablet,0
